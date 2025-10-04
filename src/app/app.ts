@@ -1,4 +1,5 @@
 import { Component, signal } from '@angular/core';
+import { DataService } from './data-service';
 // import { RouterOutlet } from '@angular/router';
 
 @Component({
@@ -8,5 +9,8 @@ import { Component, signal } from '@angular/core';
   styleUrl: './app.scss'
 })
 export class App {
-  protected readonly title = signal('Project');
+  public dataservice;
+  constructor(dataservice:DataService){
+    this.dataservice = dataservice;
+  }
 }
